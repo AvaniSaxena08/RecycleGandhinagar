@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #f5f7f6;
+  color: #1c1c1c;
+  width: 100vw;
+  overflow-x: hidden;
+}
+
+.page {
+  width: 100%;
+}
+
+/* HERO */
+.hero {
+  width: 100%;
+  min-height: 40vh;
+  background: linear-gradient(135deg, #1b5e20, #43a047);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 18px;
+  opacity: 0.95;
+}
+
+.hero-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 32px;
+  background: white;
+  color: #1b5e20;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* SECTIONS */
+.section {
+  width: 100%;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.section.light {
+  background: white;
+}
+
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+/* CONTAINER (to keep content centered but full width background) */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  width: 100%;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  padding: 26px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+  font-size: 16px;
+}
+
+.card.accent {
+  border-top: 5px solid #43a047;
+}
+
+/* STEPS */
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  font-size: 18px;
+}
+
+/* SIGNUP */
+.signup-section {
+  width: 100%;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #e8f5e9, #ffffff);
+  text-align: center;
+}
+
+.form {
+  max-width: 420px;
+  margin: 30px auto 0;
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1b5e20;
+}
+
+/* FOOTER */
+footer {
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+  background: #1b5e20;
+  color: white;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .section h2 {
+    font-size: 26px;
+  }
+}
